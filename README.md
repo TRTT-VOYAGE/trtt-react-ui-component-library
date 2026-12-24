@@ -1,4 +1,4 @@
-# trtt-react-ui-component-library
+# TRTT React UI Component Library
 
 ## 👑 DIAMOND KING ASSISTANT — AI COLLABORATOR
 
